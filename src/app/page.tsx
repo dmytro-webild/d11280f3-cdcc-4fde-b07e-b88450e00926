@@ -44,7 +44,7 @@ export default function LandingPage() {
           <HeroCentered
             background={{ variant: "plain" }}
             title="Authority is Earned."
-            description="Extreme ownership for leaders who demand operational silence and objective results."
+            description="Extreme ownership for leaders who demand operational silence and objective results. The Halioz emblem—a balanced scale intersected by a guiding quill—symbolizes our commitment to both the ruler's discipline and the sage's clarity."
             avatars={[
               { src: "http://img.b2bpic.net/free-photo/portrait-bearded-man-wearing-formal-clothes_273609-15323.jpg", alt: "Leadership" },
               { src: "http://img.b2bpic.net/free-photo/portrait-smiling-blonde-businesswoman-formal-dressed-isolated-dark-textured-background_613910-5391.jpg", alt: "Leadership" },
@@ -52,7 +52,8 @@ export default function LandingPage() {
               { src: "http://img.b2bpic.net/free-photo/successful-businesswoman-ready-challenges_1163-4336.jpg", alt: "Leadership" },
               { src: "http://img.b2bpic.net/free-photo/portrait-stylish-serious-bearded-male-wearing-elegant-suit-dark-background_613910-11332.jpg", alt: "Leadership" },
             ]}
-            buttons={[{ text: "Consult", href: "#contact" }]}
+            buttons={[{ text: "Consult", href: "#contact" }]
+            }
             marqueeItems={[
               { type: "text", text: "Operational Excellence" },
               { type: "text", text: "Objective Driven" },
